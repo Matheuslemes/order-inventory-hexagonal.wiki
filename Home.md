@@ -68,7 +68,7 @@ Before Processing - Order in PENDING Status:
 
 ![order-saved-db](https://github.com/user-attachments/assets/0e169277-9c8a-48cf-9912-65bc9096f13e)
 
-After Processing - Order Confirmed:
+After Processing - Order in CONFIRMED Status:
 
 ![order-updated](https://github.com/user-attachments/assets/e4cffef4-c356-4f9e-9aa8-3add38bb5a7e)
 
