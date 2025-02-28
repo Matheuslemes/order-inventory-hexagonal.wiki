@@ -316,9 +316,8 @@ This project incorporates unit testing to ensure the reliability, correctness, a
 
 inventory-service-v1
 
-![image](https://github.com/user-attachments/assets/dee2487f-ada6-4a56-abad-01a76c51515a)
-
+![image](https://github.com/user-attachments/assets/f9aee7df-7f04-44ba-8336-d32bc4ad42f1)
 
 order-service-v1
 
-![image](https://github.com/user-attachments/assets/05bbe040-88da-4e02-862a-d181b6560ddf)
+![image](https://github.com/user-attachments/assets/13bb45d2-06d3-46b6-858c-8fb9034819aa)
