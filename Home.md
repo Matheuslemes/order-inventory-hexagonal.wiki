@@ -307,6 +307,19 @@ Response:
 
 * Removes an order from the system.
 
+# Swagger API Documentation to the Microservices
+
+## Overview
+
+Swagger is integrated into the Order Service and Inventory Service to provide interactive API documentation. It allows developers and stakeholders to visualize, test, and understand the endpoints exposed by each microservice.
+
+### How to Access Swagger Documentation
+
+Once the microservices are running, Swagger UI can be accessed at:
+
+- Order Service: http://localhost:8080/swagger-ui.html
+
+- Inventory Service: http://localhost:8081/swagger-ui.html
 
 # Unit Testing in the Project
 
